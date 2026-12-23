@@ -2,29 +2,33 @@
   "$schema": "https://mintlify.com/schema.json",
   "name": "Velixar",
   "logo": {
-    "dark": "/images/logo-dark.svg",
-    "light": "/images/logo-light.svg",
+    "dark": "/images/logo-dark.png",
+    "light": "/images/logo-light.png",
     "href": "https://velixarai.com"
   },
   "favicon": "/images/favicon.png",
   "colors": {
     "primary": "#7C3AED",
-    "light": "#A78BFA",
+    "light": "#A67DF8",
     "dark": "#5B21B6",
+    "background": {
+      "dark": "#07080C",
+      "light": "#F8F9FC"
+    },
     "anchors": {
       "from": "#7C3AED",
-      "to": "#5B21B6"
+      "to": "#F5C767"
     }
   },
   "topbarLinks": [
     {
-      "name": "Dashboard",
+      "name": "velixarai.com",
       "url": "https://velixarai.com"
     }
   ],
   "topbarCtaButton": {
-    "name": "Get API Key",
-    "url": "https://velixarai.com/settings/api-keys"
+    "name": "Get API access",
+    "url": "https://velixarai.com/developers/#access"
   },
   "tabs": [
     {
@@ -156,6 +160,18 @@
   "analytics": {
     "ga4": {
       "measurementId": "G-QJMK1F4PWW"
+    }
+  },
+  "modeToggle": {
+    "default": "dark"
+  },
+  "font": {
+    "headings": {
+      "family": "Space Grotesk",
+      "weight": 600
+    },
+    "body": {
+      "family": "Inter"
     }
   }
 }
